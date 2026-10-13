@@ -1,0 +1,1 @@
+Generated from [docs/](https://github.com/Pendik26/pendik-app/tree/major/docs) and [content/help/](https://github.com/Pendik26/pendik-app/tree/major/content/help) on every push. Edit the files in the repo: changes made here are overwritten.
