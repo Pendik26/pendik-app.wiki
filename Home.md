@@ -24,10 +24,9 @@ app's sidebar, or go to `/docs`. Its pages are written in
   conventions, and recipes for common changes.
 - [Storage and saving](Storage-and-saving): the key registry and how
   progress is loaded from and saved to the account.
-- [Database](Database): the Supabase tables, who can see what, the SQL
-  functions, tests and schema changes.
-- [Server API](Server-API): the Edge Functions (`ai`, `admin-accounts`,
-  `drive-sync`) with their requests and responses.
+- [Database](Database): the MongoDB collections and who can see what.
+- [Server API](API): the `/api` routes and functions with their
+  requests and responses.
 - [3D anatomy atlas](3D-anatomy-atlas): the `/atlas` page's models, where they
   come from and their licence, the viewer, and how to rebuild them from
   Z-Anatomy.
@@ -37,7 +36,7 @@ app's sidebar, or go to `/docs`. Its pages are written in
 
 ## Running it
 
-- [Deploying](Deploying): the Supabase project, sign-in, Edge Function
+- [Deploying](Deploying): MongoDB Atlas, sign-in, the API
   secrets, Vercel, the Class Drive sync, the first admin, the roster and the
   past papers.
 

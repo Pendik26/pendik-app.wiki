@@ -9,7 +9,7 @@
 - [Storage and saving](Storage-and-saving)
 - [Database](Database)
 - [3D anatomy atlas](3D-anatomy-atlas)
-- [Server API](Server-API)
+- [API](API)
 - [How the numbers are worked out](How-the-numbers-are-worked-out)
 - [Deploying](Deploying)
 
