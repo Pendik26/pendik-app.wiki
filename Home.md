@@ -73,7 +73,7 @@ The same pages as **Help** in the app ([/docs](https://pendik-app.vercel.app/doc
 ### Your account
 
 - [Accounts and sync](Help-Accounts-and-sync): Creating an account, signing in with Google, how progress syncs between devices, and signing out safely.
-- [Leaderboard](Help-Leaderboard): Joining or leaving the leaderboard, your display name, and how points for the week, all time and streaks are earned.
+- [Leaderboard](Help-Leaderboard): Joining or leaving the leaderboard, your full name, and how points for the week, all time and streaks are earned.
 - [Your data and privacy](Help-Your-data-and-privacy): What is stored on your device and in your account, who can see what, and how to download or delete it all.
 
 ### Help
