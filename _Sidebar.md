@@ -12,6 +12,7 @@
 - [API](API)
 - [How the numbers are worked out](How-the-numbers-are-worked-out)
 - [Deploying](Deploying)
+- [Running Pendik](Running-Pendik)
 
 **Student help**
 

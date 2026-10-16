@@ -25,6 +25,8 @@ app's sidebar, or go to `/docs`. Its pages are written in
 - [Storage and saving](Storage-and-saving): the key registry and how
   progress is loaded from and saved to the account.
 - [Database](Database): the MongoDB collections and who can see what.
+- [Running Pendik](Running-Pendik): the after-deploy walk-through, backups,
+  monitoring and the public-content decision.
 - [Server API](API): the `/api` routes and functions with their
   requests and responses.
 - [3D anatomy atlas](3D-anatomy-atlas): the `/atlas` page's models, where they
